@@ -1784,12 +1784,128 @@
   {
     "time": "20시",
     "part": "어깨 메인 등",
-    "condition": null,
+    "condition": "좋음",
     "note": null,
     "feedback": null,
-    "totalVolume": 0,
-    "exercises": [],
-    "planned": true,
+    "totalVolume": 2375,
+    "exercises": [
+      {
+        "name": "사이드 레터럴 레이즈",
+        "sets": [
+          {
+            "weight": 1,
+            "reps": 20
+          },
+          {
+            "weight": 1,
+            "reps": 20
+          },
+          {
+            "weight": 1,
+            "reps": 20
+          },
+          {
+            "weight": 2,
+            "reps": 20
+          },
+          {
+            "weight": 2,
+            "reps": 20
+          }
+        ],
+        "volume": 140,
+        "points": []
+      },
+      {
+        "name": "페이스 풀",
+        "sets": [
+          {
+            "weight": 10,
+            "reps": 15
+          },
+          {
+            "weight": 5,
+            "reps": 15
+          },
+          {
+            "weight": 5,
+            "reps": 15
+          },
+          {
+            "weight": 10,
+            "reps": 15
+          }
+        ],
+        "volume": 450,
+        "points": []
+      },
+      {
+        "name": "렛풀다운",
+        "sets": [
+          {
+            "weight": 15,
+            "reps": 15
+          },
+          {
+            "weight": 20,
+            "reps": 15
+          },
+          {
+            "weight": 20,
+            "reps": 15
+          },
+          {
+            "weight": 20,
+            "reps": 15
+          }
+        ],
+        "volume": 1125,
+        "points": []
+      },
+      {
+        "name": "케이블 시티드 로우",
+        "sets": [
+          {
+            "weight": 10,
+            "reps": 15
+          },
+          {
+            "weight": 10,
+            "reps": 15
+          },
+          {
+            "weight": 10,
+            "reps": 15
+          },
+          {
+            "weight": 10,
+            "reps": 15
+          }
+        ],
+        "volume": 600,
+        "points": []
+      },
+      {
+        "name": "행잉 레그레이즈",
+        "sets": [
+          {
+            "weight": 1,
+            "reps": 20
+          },
+          {
+            "weight": 1,
+            "reps": 20
+          },
+          {
+            "weight": 1,
+            "reps": 20
+          }
+        ],
+        "volume": 60,
+        "points": []
+      }
+    ],
+    "planned": false,
     "date": "2026-12-02",
     "weekday": "수",
     "dateLabel": "12월 2일"
