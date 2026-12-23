@@ -2053,5 +2053,18 @@
     "date": "2026-12-16",
     "weekday": "수",
     "dateLabel": "12월 16일"
+  },
+  {
+    "time": "20시",
+    "part": "하체",
+    "condition": null,
+    "note": null,
+    "feedback": null,
+    "totalVolume": 0,
+    "exercises": [],
+    "planned": true,
+    "date": "2026-12-23",
+    "weekday": "수",
+    "dateLabel": "12월 23일"
   }
 ]
